@@ -28,7 +28,7 @@ These groups can be named anything, just remember what you called them, it will 
 
 For an example the way I would split this character is like so:
 
-![https://i.imgur.com/YRLiltX.png](Character Split into Vertex groups)
+![Character Split into Vertex groups]( https://i.imgur.com/YRLiltX.png)
 
 ### Objects
 This section is pretty self-explanatory and brief. It is important that your Target Face mesh does not share any name with any other object e.g. `Face`, `Face.001`, `Face.002`, etc...
