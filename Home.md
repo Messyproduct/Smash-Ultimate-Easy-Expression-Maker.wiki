@@ -104,7 +104,7 @@ Fill in all the fields with the appropriate data, make the target object the act
 ![Finished Expressions](https://i.imgur.com/N9UyMB7.png)
 
 <br> 
-If you are having trouble navigating the UI, take a look at [this demo video](https://www.youtube.com/watch?v=AJ_eNFuuSTw) it should demonstrate the usage
+If you are having trouble navigating the UI, take a look at [this demo video](https://youtu.be/AJ_eNFuuSTw) it should demonstrate the usage
 
 <br>
 
