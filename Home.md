@@ -104,7 +104,7 @@ Fill in all the fields with the appropriate data, make the target object the act
 ![Finished Expressions](https://i.imgur.com/N9UyMB7.png)
 
 <br> 
-If you are having trouble navigating the UI, take a look at [this demo video](https://youtu.be/AJ_eNFuuSTw) it should demonstrate the usage
+If you are having trouble navigating the UI, take a look at [this demo video](https://www.youtube.com/watch?v=AJ_eNFuuSTw) it should demonstrate the usage
 
 <br>
 
@@ -114,7 +114,7 @@ Also be careful if you have a lower end machine, I don't know how well batch cre
 
 Your best bet is to get one mesh of each looking the way you want it with single creation then move onto the batch when you are confident the smooth factor and steps are good. It takes a little trial and error to find the sweet spot for your specific model
 
-### Closing Thoughts
+## Closing Thoughts
 If there is anything unclear in this tutorial please let me know, my goal is to make this tool accessible to everyone, and that includes the documentation
 
 I really hope the modders in this community get a lot of use out of this tool. No need to credit me for anything, just keep making awesome things!
