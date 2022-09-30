@@ -87,14 +87,25 @@ I'll now go over each field and what it means:
 | Make Base Face      | On or Off                                         | Creates the Base face if turned on                                                                                                                               |
 | Verbose Logging     | On or Off                                         | Makes the Python Log more detailed, useful for bugfixing/troubleshooting       
 
+<br>
 
 ![Diagram](https://i.imgur.com/TcLMb5h.png)
 
-These diagrams are just for those who are curious feel free to disregard the math, if I were you I'd try the default values first than tweak them very slightly
+<br>
+
+These diagrams are just for those who are curious, feel free to disregard the math, if I were you I'd try the default values first than tweak them very slightly
+
+<br>
 
 Fill in all the fields with the appropriate data, make the target object the active selected object, and press go and within a few seconds all your meshes will be generated
 
+If you are having trouble navigating the UI, take a look at [this demo video](https://www.youtube.com/watch?v=AJ_eNFuuSTw) it should demonstrate the usage:
+
+<br>
+
 ![Finished Expressions](https://i.imgur.com/N9UyMB7.png)
+
+<br>
 
 ### Tips
 I recommend first trying your luck at generating one mesh before you do the full batch. This will give you the opportunity to tweak the smoothing steps without committing to the whole batch.
