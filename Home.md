@@ -99,11 +99,12 @@ These diagrams are just for those who are curious, feel free to disregard the ma
 
 Fill in all the fields with the appropriate data, make the target object the active selected object, and press go and within a few seconds all your meshes will be generated
 
-If you are having trouble navigating the UI, take a look at [this demo video](https://www.youtube.com/watch?v=AJ_eNFuuSTw) it should demonstrate the usage:
-
 <br>
 
 ![Finished Expressions](https://i.imgur.com/N9UyMB7.png)
+
+<br> 
+If you are having trouble navigating the UI, take a look at [this demo video](https://www.youtube.com/watch?v=AJ_eNFuuSTw) it should demonstrate the usage
 
 <br>
 
