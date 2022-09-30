@@ -24,7 +24,7 @@ The Tool Requires 3 Vertex Groups, they are:
 
 These groups can be named anything, just remember what you called them, it will be needed for a later step
 
-[Shantae Character example](https://i.imgur.com/K439DUU.png)
+![Shantae Character Example](https://i.imgur.com/K439DUU.png)
 
 For an example the way I would split this character is like so:
 
