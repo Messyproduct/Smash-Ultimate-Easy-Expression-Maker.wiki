@@ -103,10 +103,11 @@ Fill in all the fields with the appropriate data, make the target object the act
 
 ![Finished Expressions](https://i.imgur.com/N9UyMB7.png)
 
-<br> 
-If you are having trouble navigating the UI, take a look at [this demo video](https://www.youtube.com/watch?v=AJ_eNFuuSTw) it should demonstrate the usage
 
-<br>
+If you are having trouble navigating the UI, take a look at the demo video below, it should demonstrate the usage
+
+[video link](https://www.youtube.com/watch?v=AJ_eNFuuSTw)
+
 
 ### Tips
 I recommend first trying your luck at generating one mesh before you do the full batch. This will give you the opportunity to tweak the smoothing steps without committing to the whole batch.
