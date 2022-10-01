@@ -32,6 +32,12 @@ For an example the way I would split this character is like so:
 
 Note that in the example the BaseFace (white) vertex group completely surrounds both the mouth (red) and eye (blue) groups. It is required for this plugin that the mouth and eye vertex groups be completely surrounded by at least one face of baseface vertices like the image above. If your face and mouth vertex groups directly touch their will likely be unexpected errors.
 
+Additionally, this add-on only functions for expressions with a split eye and mouth mesh. These vertex groups must be separated by at least one row of face in the base face. The base face vertex group should completely surround both the face shape key and the mouth shape key. 
+
+If a vertex is in both the mouth vertex group **AND** eye vertex group, your results will not be stellar
+
+<br>
+
 ### Objects
 This section is pretty self-explanatory and brief. It is important that your Target Face mesh does not share any name with any other object e.g. `Face`, `Face.001`, `Face.002`, etc...
 
@@ -72,6 +78,7 @@ Now we will get into the add-on usage section. The Easy Expression Maker is Loca
 
 Please note that these data values vary from each model/workspace and these are only my particular values, you will likely have different ones
 
+### Data Fields
 I'll now go over each field and what it means:
 | Field               | Accepted Values                                   | Description                                                                                                                                                      |
 |---------------------|---------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -91,13 +98,40 @@ I'll now go over each field and what it means:
 
 <br>
 
+### Smoothing Algorithm [Skip if you don't like math]
+
 ![Diagram](https://i.imgur.com/TcLMb5h.png)
 
 <br>
 
 These diagrams are just for those who are curious, feel free to disregard the math, if I were you I'd try the default values first than tweak them very slightly
 
+To state the algorithm in a human readable format, if the smooth value was `.3` aka `30%` and the step value was `4`
+
+    Step 1: The first set of vertices would be smoothed to the basis at:
+
+    100% = 100% of basis shape
+
+
+    Step 2: The second set of vertices would be smoothed at:
+    
+    100% - (30% * 60% * 90%) = 83.8% of basis shape
+
+
+    Step 3: The Third set of vertices would be smoothed at:
+    
+    100% - (60% * 90%) = 46% of basis shape
+
+
+    Step 4: The Fourth set of vertices would be smoothed at:
+    
+    100% - (90%) =  10% of basis shape
+
+The purpose of this algorithm is to smooth the vertices in a rounded way to make the transition less noticeable. Its okay if you don't understand the math in place here, just try the default values and tweak them if you aren't happy with the smoothing
+
 <br>
+
+### Generation
 
 Fill in all the fields with the appropriate data, make the target object the active selected object, and press go and within a few seconds all your meshes will be generated
 
