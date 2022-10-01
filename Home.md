@@ -30,6 +30,8 @@ For an example the way I would split this character is like so:
 
 ![Character Split into Vertex groups]( https://i.imgur.com/YRLiltX.png)
 
+Note that in the example the BaseFace vertex group completely surrounds both the mouth and eye groups. It is required for this plugin that the mouth and eye vertex groups be completely surrounded by at least one face of baseface vertices like the image above. If your face and mouth vertex groups directly touch their will likely be unexpected errors.
+
 ### Objects
 This section is pretty self-explanatory and brief. It is important that your Target Face mesh does not share any name with any other object e.g. `Face`, `Face.001`, `Face.002`, etc...
 
