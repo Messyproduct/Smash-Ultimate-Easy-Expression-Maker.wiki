@@ -1,7 +1,7 @@
 Welcome to the Smash Ultimate Easy Expression Maker wiki! This page will give you all the info you need to use this tool for your mods. It doesn't take much time to set up but it is required for the tool to output the correct results.
 
 If you are a visual person, there is a video tutorial, do note that the video will not cover everything so it is still recommended that you read this guide in its entirety first:
-[Supplemental Video Tutorial](https://youtu.be/lvzmYKpE3aA)
+[Supplemental Video Tutorial](https://www.youtube.com/watch?v=QfA38oFBsTQ)
 
 ## Preface
 This tool is designed to be as user friendly as possible. That being said, this guide will function based on the assumption that you already know how to use Blender. This wiki will be discussing `Vertex Groups` and `Shape Keys`. If you don't know what those are or how to use them I strongly suggest watching a tutorial.
