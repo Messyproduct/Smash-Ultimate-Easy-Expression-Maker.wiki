@@ -1,4 +1,4 @@
-Welcome to the Expression Maker wiki! This page will give you all the info you need to use this tool for your mods. It doesn't take much time to set up but it is required for the tool to output the correct results.
+Welcome to the Smash Ultimate Easy Expression Maker wiki! This page will give you all the info you need to use this tool for your mods. It doesn't take much time to set up but it is required for the tool to output the correct results.
 
 ## Preface
 This tool is designed to be as user friendly as possible. That being said, this guide will function based on the assumption that you already know how to use Blender. This wiki will be discussing `Vertex Groups` and `Shape Keys`. If you don't know what those are or how to use them I strongly suggest watching a tutorial.
