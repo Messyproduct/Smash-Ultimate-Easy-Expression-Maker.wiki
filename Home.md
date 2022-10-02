@@ -127,7 +127,7 @@ To state the algorithm in a human readable format, if the smooth value was `.3` 
     
     100% - (90%) =  10% of basis shape
 
-The purpose of this algorithm is to smooth the vertices in a rounded way to make the transition less noticeable. Its okay if you don't understand the math in place here, just try the default values and tweak them if you aren't happy with the smoothing
+The purpose of this algorithm is to smooth the vertices in a rounded way to make the transition less noticeable. Its okay if you don't understand the math in play here, just try the default values and tweak them slightly if you aren't happy with the smoothing
 
 <br>
 
