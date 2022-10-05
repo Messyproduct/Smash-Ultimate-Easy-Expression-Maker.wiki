@@ -59,10 +59,7 @@ The tool is very specific on what it needs to work so the following are the rule
 * **ONLY** include shape keys that you want to make an expression with, the shape keys you used to initially make the expressions should be deleted to avoid potential problems
 * Each shape key **MUST** be named appropriately, this means:
   * **No** Duplicate shape key names (e.g. `Pattern A Eyes` and `Pattern A Eyes.001`)
-  * Eye Meshes **MUST** contain at least one of these terms:
-    * `eye, blink, harf, half`
-  * Mouth Meshes **MUST NOT** contain words from the previous list but **MUST** include at least one of these terms:
-    * `mouth, face, ouch, down, talk, heavyattack, voice, pattern, escape, attack, heavyouch, ottotto, fura, hot, bound, result`
+  * Following these guidelines: [Additional Shape Key Naming Rules](https://github.com/Messyproduct/Smash-Ultimate-Easy-Expression-Maker/wiki/Additional-Shape-Key-Naming-Rules)
 
 If you are any way confused about the naming requirements for shape keys so long as the *Eye Keys* contain the word `EYE` and the *mouth Keys* the word `MOUTH` you should be okay. I chose this scheme to make it so if you like you can copy and paste the exact smash expression names into the shape key for instant importing, however you can always rename them later.
 
