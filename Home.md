@@ -56,7 +56,7 @@ The tool is very specific on what it needs to work so the following are the rule
 * Your shape keys **MUST** be relative (check box activated in bottom right)
 * Each set of shape keys **MUST** be separated e.g. if a character has both `Pattern A Eyes` *and* `Pattern A Mouth` Expressions they must be in 2 separate shape keys
 * Your Basis Shape **MUST** be the **first** shape key in the list, this will be used for smoothing and preserving normals
-* **ONLY** include shape keys that you want to make an expression with, the shape keys you used to initially make the expressions should be deleted to avoid potential problems
+* **ONLY** include shape keys that you want to make an expression with, the shape keys you used to initially make the expressions should be deleted (except basis shape) to avoid potential problems
 * Each shape key **MUST** be named appropriately, this means:
   * **No** Duplicate shape key names (e.g. `Pattern A Eyes` and `Pattern A Eyes.001`)
   * Following these guidelines: [Additional Shape Key Naming Rules](https://github.com/Messyproduct/Smash-Ultimate-Easy-Expression-Maker/wiki/Additional-Shape-Key-Naming-Rules)
