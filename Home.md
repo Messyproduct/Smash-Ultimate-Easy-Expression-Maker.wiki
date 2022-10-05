@@ -98,7 +98,7 @@ I'll now go over each field and what it means:
 
 <br>
 
-### Smoothing Algorithm [Skip if you don't like math]
+### Smoothing Algorithm (Skip if you don't like math)
 
 ![Diagram](https://i.imgur.com/TcLMb5h.png)
 
