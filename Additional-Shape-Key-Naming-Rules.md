@@ -16,6 +16,7 @@ Mouth Shape Keys are slightly more complicated. First off, they must not contain
 ### Skipped Shapes
 Shape keys that do not contain any of these terms will be skipped and no mesh will be generated
 <br>
+<br>
 ## Reasoning
 This distinction is made because some expressions in smash contain both these terms, an example being: `trail_Blink_Heavyhit_VIS_O_OBJShape` for the eye mesh, and `trail_Mouth_Heavyhit_VIS_O_OBJShape` for the mouth mesh. In both these cases, the term heavyhit is found; to make the tool handle most (if not all) edge cases eye is given priority for this overlap. 
 
