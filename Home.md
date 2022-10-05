@@ -35,7 +35,7 @@ For an example the way I would split this character is like so:
 
 Note that in the example the BaseFace (white) vertex group completely surrounds both the mouth (red) and eye (blue) groups. 
 
-This add-on only functions for expressions with a split eye and mouth mesh. These vertex groups must be separated by at least one row of face in the base face. The base face vertex group should completely surround both the face shape key and the mouth shape key.
+This add-on only functions for expressions with a split eye and mouth mesh. These vertex groups must be separated by at least one row of faces in the base face vertex group. The `base face vertex group (white)` should completely surround both the `eye vertex group (blue)` and the `mouth vertex group (red)`.
 
 If a vertex is in both the mouth vertex group **AND** eye vertex group, your results will not be stellar
 
