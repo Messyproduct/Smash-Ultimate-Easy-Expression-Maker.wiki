@@ -14,7 +14,7 @@ Mouth Shape Keys are slightly more complicated. First off, they must not contain
 <br>
 <br>
 ### Skipped Shapes
-Shape keys that do not contain any of these terms will be skipped and no mesh will be generated
+Shape keys that do not contain any of the terms in the two above lists will be skipped and no mesh will be generated
 <br>
 <br>
 ## Reasoning
