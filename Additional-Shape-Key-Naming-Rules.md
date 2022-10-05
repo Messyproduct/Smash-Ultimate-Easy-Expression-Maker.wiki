@@ -31,4 +31,8 @@ Refer to the following chart regarding shape key name to expression type determi
 | Basis                               | NONE            | SKIP                     |
 
 ## EASY MODE
-If you are still unclear on how this system works, it would be best to name your expression in a simple way such as: `Openblink (Eyes)` and `Face_N (Mouth)`. This way is fool proof but will require some additional renaming prior to export.
+If you are still unclear on how this system works, it would be best to name your expression in a simple way such as: 
+
+`Openblink (Eyes)` *and* `Face_N (Mouth)`
+
+This way is fool proof but will require some additional renaming prior to export.
