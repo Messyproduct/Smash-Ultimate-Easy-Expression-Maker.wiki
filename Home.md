@@ -105,7 +105,16 @@ I'll now go over each field and what it means:
 
 <br>
 
-These diagrams are just for those who are curious, feel free to disregard the math, if I were you I'd try the default values first than tweak them very slightly
+These diagrams are just for those who are curious, feel free to disregard the math, if I were you I'd try the default values first than tweak them very slightly, or try some of my values I have used before in the table below:
+
+
+| Polygon Amount | Steps | Factor |
+|:--------------:|:-----:|:------:|
+|       Hi       | 4     | 0.2    |
+|       Mid      | 3     | 0.3    |
+|       Low      | 2     | 0.4    |
+
+<br>
 
 To state the algorithm in a human readable format, if the smooth value was `.3` aka `30%` and the step value was `4`
 
@@ -128,15 +137,7 @@ To state the algorithm in a human readable format, if the smooth value was `.3` 
     
     100% - (90%) =  10% of basis shape
 
-The purpose of this algorithm is to smooth the vertices in a rounded way to make the transition less noticeable. Its okay if you don't understand the math in play here, just try the default values and tweak them slightly if you aren't happy with the smoothing, or try some of my values I have used in the table below:
-
-<br>
-
-| Polygon Amount | Steps | Factor |
-|:--------------:|:-----:|:------:|
-|       Hi       | 4     | 0.2    |
-|       Mid      | 3     | 0.3    |
-|       Low      | 2     | 0.4    |
+The purpose of this algorithm is to smooth the vertices in a rounded way to make the transition less noticeable. Its okay if you don't understand the math in play here, just try the default values and tweak them slightly if you aren't happy with the smoothing.
 
 <br>
 
