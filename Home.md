@@ -33,9 +33,9 @@ For an example the way I would split this character is like so:
 
 ![Character Split into Vertex groups]( https://i.imgur.com/YRLiltX.png)
 
-Note that in the example the BaseFace (white) vertex group completely surrounds both the mouth (red) and eye (blue) groups. It is required for this plugin that the mouth and eye vertex groups be completely surrounded by at least one face of baseface vertices like the image above. If your face and mouth vertex groups directly touch their will likely be unexpected errors.
+Note that in the example the BaseFace (white) vertex group completely surrounds both the mouth (red) and eye (blue) groups. 
 
-Additionally, this add-on only functions for expressions with a split eye and mouth mesh. These vertex groups must be separated by at least one row of face in the base face. The base face vertex group should completely surround both the face shape key and the mouth shape key. 
+This add-on only functions for expressions with a split eye and mouth mesh. These vertex groups must be separated by at least one row of face in the base face. The base face vertex group should completely surround both the face shape key and the mouth shape key.
 
 If a vertex is in both the mouth vertex group **AND** eye vertex group, your results will not be stellar
 
