@@ -81,7 +81,7 @@ Please note that these data values vary from each model/workspace and these are 
 ### Data Fields
 I'll now go over each field and what it means:
 | Field               | Accepted Values                                   | Description                                                                                                                                                      |
-|---------------------|---------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------------------:|:-------------------------------------------------:|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Split Target        | Objects Currently Loaded in the Scene             | The face mesh that contains all of your shape keys                                                                                                               |
 | Eye Vertex Group    | Vertex Groups of the Split Target                 | The eye group that you defined in an earlier step                                                                                                                |
 | Mouth Vertex Group  | Vertex Groups of the Split Target                 | The mouth group that you defined in an earlier step                                                                                                              |
@@ -127,7 +127,15 @@ To state the algorithm in a human readable format, if the smooth value was `.3` 
     
     100% - (90%) =  10% of basis shape
 
-The purpose of this algorithm is to smooth the vertices in a rounded way to make the transition less noticeable. Its okay if you don't understand the math in play here, just try the default values and tweak them slightly if you aren't happy with the smoothing
+The purpose of this algorithm is to smooth the vertices in a rounded way to make the transition less noticeable. Its okay if you don't understand the math in play here, just try the default values and tweak them slightly if you aren't happy with the smoothing, or try some of my values I have used in the table below:
+
+<br>
+
+| Polygon Amount | Steps | Factor |
+|:--------------:|:-----:|:------:|
+|       Hi       | 4     | 0.2    |
+|       Mid      | 3     | 0.3    |
+|       Low      | 2     | 0.4    |
 
 <br>
 
